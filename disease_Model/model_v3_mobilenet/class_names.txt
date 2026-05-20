@@ -1,0 +1,15 @@
+alopecia
+demodicosis
+dermatitis
+eosinophilic_plaque
+flea_allergy
+foot_mouth
+fungal_infections
+healthy
+hypersensitivity
+lumpy_skin
+mange_
+miliary_dermatitis
+ringworm
+scabies
+warts
