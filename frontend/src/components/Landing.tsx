@@ -32,7 +32,7 @@ const Landing = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-[0_2px_10px_-3px_rgba(6,81,237,0.1)] border border-indigo-50 mb-8 animate-fade-in">
             <Heart className="w-4 h-4 text-red-500 fill-current" />
-            <span className="text-sm font-semibold text-gray-600">Trusted by 10,000+ Animal Lovers</span>
+            <span className="text-sm font-semibold text-gray-600">Trusted by 500+ Animal Lovers</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-extrabold text-gray-900 tracking-tight mb-8 leading-[1.1]">
